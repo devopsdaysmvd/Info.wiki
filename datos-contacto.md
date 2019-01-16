@@ -15,7 +15,7 @@
 
 # Miguel Castro
 * mcastro@netascom.com
-* @twitter???
+* @netascom
 * https://www.linkedin.com/in/miguel-castro-1bb44b1b/
 
 # Xavier Verdino
