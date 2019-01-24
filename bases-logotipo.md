@@ -4,6 +4,6 @@
 
 Además del logo diseñar:
 - Sticker
-- Pulover
+- Remera
 - Membrete para documentos
 - Template de brochure (para imprimir cronograma)
