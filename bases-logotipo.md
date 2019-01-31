@@ -1,9 +1,27 @@
-- El tema principal del logo tiene que ser "El Mate"
-- Debe tomar elementos del logo oficial de DevOpsDays
-- Colores predominantes?
+Introducción: Devopsdays es una serie de conferencias técnicas que se desarrollan a lo largo del mundo, cubriendo temas de desarrollo de software, Infraestructura de TI, Operaciones de TI, y la intersección entre ellas. Cada evento es llevado a cabo por voluntarios locales. 
+La mayoría de los eventos presentan una combinación de charlas seleccionadas y espacios abiertos. Los temas incluyen automatización, testing, seguridad, y cultura organizacional.
+El primer DevopsDay se realizó en Ghent, Bélgica, en 2009. A partir de ahí, los eventos se han multiplicado. Puede verse la lista de eventos en [la página principal del sitio DevopsDays](https://www.devopsdays.org/)
 
-Además del logo diseñar:
-- Sticker
-- Remera
-- Membrete para documentos
-- Template de brochure (para imprimir cronograma)
+Objetivo: Disponer de un logo que, tomando en cuenta los elementos principales del logo de DevopsDays, incluya elementos que identifiquen el evento que se realizará en Montevideo, Uruguay.
+
+Los elementos principales del logo de DevopsDays es un conjunto de engranajes, en distintos tonos de azul.
+![Logo DevopsDays Cerebro con Engranajes en tonos de azul.](https://www.devopsdays.org/img/event-logo-square.jpg)
+
+Reglas.
+- Debe tomar elementos del logo oficial de DevOpsDays
+- Utilizar elementos que identifiquen a Montevideo, o a los uruguayos, ej. el mate, Palacio Salvo, tango, candombe.
+- Colores sugeridos: distintos tonos de azul.
+- Debe contener el texto "DEVOPSDAYS MONTEVIDEO 2019"
+- Debe ser un trabajo original de la/s persona/s que lo presentan.
+- ** ¿Pedimos el copyright o se lo dejamos al creador, que nos debe dar una autorización de uso sin limitación? yo no tengo muy claro los temas legales que implican estas cosas.**
+- Debe poder adaptarse para ser usado en el sitio web y en plataformas de redes sociales.
+- El diseño debe ser apropiado para ser usado tanto en fondo blanco como de color.
+- Además del logo diseñar:
+    - Sticker
+    - Remera
+    - Membrete para documentos
+    - Template de brochure (para imprimir cronograma)
+- La fecha límite para presentar diseños es el 1/3/2019??
+- Un panel de 3 jueces seleccionará el ganador. El logo será presentado en el lanzamiento del evento.
+
+Agradecemos que compartan su tiempo y talento para participar en esta competición. Apreciamos el gran cuidado y consideración que implica la creación de un logo.
