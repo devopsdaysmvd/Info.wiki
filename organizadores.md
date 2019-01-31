@@ -27,8 +27,3 @@
 * julio.fitipaldo@Nublit.com
 * @juliofitipaldo
 * https://www.linkedin.com/in/julio-fitipaldo-6431a718/
-
-# Jorge Pais
-* jorge.pais@pyxis.com.uy
-* @jpais
-* http://linkedin.com/in/jorgepais
