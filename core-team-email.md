@@ -6,7 +6,7 @@ One of us met Rafael Gomez last year on DevOpsDays Rio where he encouraged us to
 
 We are already having regular meetings and decided to organize the event on a open and transparent way so all information/discussions is public available on https://github.com/devopsdaysmvd/docs.
 
-We've been already in touch with Rafael Gomez and Mike Rosado from global core team but now we request to be officially accepted as local organizers of DevOpsDays Montevideo 2019. We look forward to schedule official kick-off meeting and hope to see Montevideo soon as TBD on DevOpsDays website.
+We've been already in touch with Rafael Gomez and Mike Rosado from global core team but now we request to be officially accepted as local organizers of DevOpsDays Montevideo 2019. We look forward to schedule official kick-off meeting and hope to see Montevideo soon as TBD on DevOpsDays website. Our target date for the event is first half of August.
 
 Full local organizers list is available in https://github.com/devopsdaysmvd/docs/wiki/organizadores
 
