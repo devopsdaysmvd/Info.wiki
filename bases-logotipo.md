@@ -13,7 +13,6 @@ Reglas.
 - Colores sugeridos: distintos tonos de azul.
 - Debe contener el texto "DEVOPSDAYS MONTEVIDEO 2019"
 - Debe ser un trabajo original de la/s persona/s que lo presentan.
-- ** ¿Pedimos el copyright o se lo dejamos al creador, que nos debe dar una autorización de uso sin limitación? yo no tengo muy claro los temas legales que implican estas cosas.**
 - Debe poder adaptarse para ser usado en el sitio web y en plataformas de redes sociales.
 - El diseño debe ser apropiado para ser usado tanto en fondo blanco como de color.
 - Además del logo diseñar:
@@ -21,7 +20,8 @@ Reglas.
     - Remera
     - Membrete para documentos
     - Template de brochure (para imprimir cronograma)
-- La fecha límite para presentar diseños es el 1/3/2019??
+- <<poner texto legal>>
+- La fecha límite para presentar diseños es el 31/3/2019
 - Un panel de 3 jueces seleccionará el ganador. El logo será presentado en el lanzamiento del evento.
 
 Agradecemos que compartan su tiempo y talento para participar en esta competición. Apreciamos el gran cuidado y consideración que implica la creación de un logo.
