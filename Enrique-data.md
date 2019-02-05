@@ -1,1 +1,10 @@
-N
+- name: "Enrique Verdes"
+- employer: "AT Innovando Juntos"
+- twitter: "enriqueverdes"
+- github: "everdes-at"
+- facebook: ""
+- linkedin: "https://www.linkedin.com/in/enriqueverdes/"
+- website: "https://www.linkedin.com/in/enriqueverdes/"
+- bio: ""
+- image: ""
+
