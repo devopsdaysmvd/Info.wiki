@@ -23,5 +23,8 @@ Reglas.
 - <<poner texto legal>>
 - La fecha límite para presentar diseños es el 31/3/2019
 - Un panel de 3 jueces seleccionará el ganador. El logo será presentado en el lanzamiento del evento.
+- La creación ganadora del concurso será de exclusiva propiedad del Organizador sin devengarse precio o costo alguno.
+
+- El ganador podrá utilizar el logo creado a fines de acreditar sus antecedentes y méritos.
 
 Agradecemos que compartan su tiempo y talento para participar en esta competición. Apreciamos el gran cuidado y consideración que implica la creación de un logo.
