@@ -9,9 +9,14 @@
 * https://www.linkedin.com/in/genrylg/
 
 # Enrique Verdes
-* everdes@at.com.uy
-* @EnriqueVerdes
-* https://www.linkedin.com/in/enriqueverdes/
+* email: everdes@at.com.uy
+* twitter: @EnriqueVerdes
+* employer: "AT Innovando Juntos"
+* github: "everdes-at"
+* website: "https://www.linkedin.com/in/enriqueverdes/"
+* linkedin: https://www.linkedin.com/in/enriqueverdes/
+* bio: ""
+* image: ""
 
 # Miguel Castro
 * mcastro@netascom.com
