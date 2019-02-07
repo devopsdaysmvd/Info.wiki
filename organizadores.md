@@ -23,7 +23,7 @@
 * @XavierVerdino1
 * https://www.linkedin.com/in/xavier-verdino-001a9b20/
 
-# Julio Fitipaldo
-* julio.fitipaldo@Nublit.com
-* @juliofitipaldo
-* https://www.linkedin.com/in/julio-fitipaldo-6431a718/
+# Jorge Pais
+* jorge.pais@pyxis.com.uy
+* @jpais
+* https://www.linkedin.com/in/jorgepais/
