@@ -1,8 +1,3 @@
-# Jorge Pais
-* jorge.pais@pyxis.com.uy
-* @jpais
-* https://www.linkedin.com/in/jorgepais/
-
 # Julio Fitipaldo
 * julio.fitipaldo@Nublit.com
 * @juliofitipaldo
