@@ -4,17 +4,23 @@
 * https://www.linkedin.com/in/andresantoniuk/
 
 # Genry Leyva González
-* gleyvaglez@gmail.com
-* @genrylg
-* https://www.linkedin.com/in/genrylg/
+* email: "gleyvaglez@gmail.com"
+* employer: "Arnaldo C. Castro S.A."
+* twitter: "@genrylg"
+* github: "genrylg"
+* facebook: ""
+* linkedin: "https://www.linkedin.com/in/genrylg/"
+* website: "https://www.linkedin.com/in/genrylg/"  
+* bio: ""
+* image: ""
 
 # Enrique Verdes
-* email: everdes@at.com.uy
-* twitter: @EnriqueVerdes
+* email: "everdes@at.com.uy"
+* twitter: "@EnriqueVerdes"
 * employer: "AT Innovando Juntos"
 * github: "everdes-at"
 * website: "https://www.linkedin.com/in/enriqueverdes/"
-* linkedin: https://www.linkedin.com/in/enriqueverdes/
+* linkedin: "https://www.linkedin.com/in/enriqueverdes/"
 * bio: ""
 * image: ""
 
