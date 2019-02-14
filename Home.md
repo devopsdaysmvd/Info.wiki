@@ -1,3 +1,5 @@
+* [¿Cómo participar?](como-participar)
+
 * Minutas de reunión
 
     * [2019-01-16](meeting-20190116)
