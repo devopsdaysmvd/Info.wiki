@@ -11,27 +11,27 @@ Toda la interacción la estamos manejando como proyecto en https://github.com/de
 # Equipo organizador:
 El [equipo organizador inicial](https://www.devopsdays.org/events/2019-montevideo/contact/) luego de varias interacciones informales empezó una rutina de reuniones periódicas los Jueves a las 8:30 am.
 
-Aspiramos a que el equipo organizador sea de 8 personas y proponemos el siguiente mecanismo para completar el cupo.
+Aspiramos a que el equipo organizador sea de por lo menos 8 personas y proponemos el siguiente mecanismo para completar el cupo.
 * Quien tenga interés de sumarse al equipo organizador deberá ser aceptado por el equipo organizador inicial y podrá empezar a participar de las reuniones.
 * A fin de Marzo se decidirá quienes se agregarán al equipo organizador considerando el % de asistencia a las reuniónes y en caso de empate mediante votación del equipo inicial.
 
 ## Roles
-* TBD
-  - sponsors
+* Rol 1
   - relaciones institucionales
-* TBD
+  - sponsors
+* Rol 2
   - website updates
   - social media
-* TBD
+* Rol 3
   - talk proposals
   - ignite proposals
-* TBD
+* Rol 4
  - venue, catering, local things, hotel
-* TBD
+* Rol 5
  - registration, invoicing, questions
-* TBD
+* Rol 6
  - evening event logistics
-* TBD
+* Rol 7
  - t-shirts
  - merchandizing
 
