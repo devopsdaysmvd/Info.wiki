@@ -13,31 +13,31 @@ El [equipo organizador inicial](https://www.devopsdays.org/events/2019-montevide
 
 Aspiramos a que el equipo organizador sea de por lo menos 8 personas y proponemos el siguiente mecanismo para completar el cupo.
 * Quien tenga interés de sumarse al equipo organizador deberá ser aceptado por el equipo organizador inicial y podrá empezar a participar de las reuniones.
-* A fin de Marzo se decidirá quienes se agregarán al equipo organizador considerando el % de asistencia a las reuniónes y en caso de empate mediante votación del equipo inicial.
+* A fin de Marzo se decidirá quienes se agregarán al equipo organizador considerando un mínimo de asistencia de 60% a las reuniónes y en caso de empate mediante votación del equipo inicial.
 
 ## Roles
-* Rol 1
+* Rol 1 (Andres / Xavier)
   - relaciones institucionales
   - sponsors
-* Rol 2
+* Rol 2 (Andres)
   - website updates
   - social media
-* Rol 3
+* Rol 2 (Enrique / Jorge)
   - talk proposals
   - ignite proposals
-* Rol 4
+* Rol 3 (Enrique / Genry)
  - venue, catering, local things, hotel
-* Rol 5
+* Rol 4 ( Miguel )
  - registration, invoicing, questions
-* Rol 6
+* Rol 5 (Sponsor a definir)
  - evening event logistics
-* Rol 7
+* Rol 6 (Enrique / Genry)
  - t-shirts
  - merchandizing
 
 # Equipo Colaborador
-Se abrirá también un registro para colaboradores...
-Habrá reuniones (mensuales?) abiertas en las que se invitará a todos los interesados en participar como colaborador.
+Se abrirá también un registro para colaboradores a través de https://github.com/devopsdaysmvd/Info/issues/7
+Habrá reuniones abiertas en las que se invitará a todos los interesados en participar como colaborador.
 
 # En todos los casos:
 * los participantes deben aceptar y observar el código de conducta establecido para el evento https://www.devopsdays.org/events/2019-montevideo/conduct/
