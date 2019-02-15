@@ -34,4 +34,4 @@ Habrá reuniones abiertas en las que se invitará a todos los interesados en par
 |<ul><li> venue, catering, local things, hotel</li></ul>|**Enrique** / **Genry**|
 |<ul><li>registration, invoicing, legal</li></ul> |**Miguel**|
 |<ul><li> merchandizing</li><li>t-shirts</li></ul> |**Genry** / **Xavier**|
-|<ul><li> evening event</li><li>social media</li></ul> |sponsor a definir|
+|<ul><li> evening event</li></ul> |sponsor a definir|
