@@ -10,7 +10,7 @@ Siendo un evento sin fines de lucro y organizado por la comunidad entendemos fun
 Toda la interacción la estamos manejando como proyecto en https://github.com/devopsdaysmvd/info
 
 ## Equipo organizador
-El [equipo organizador inicial](https://www.devopsdays.org/events/2019-montevideo/contact/) luego de varias interacciones informales empezó una rutina de reuniones periódicas los Jueves a las 8:30 am.
+El [equipo organizador inicial](https://www.devopsdays.org/events/2019-montevideo/contact/) luego de varias interacciones informales empezó una rutina de reuniones periódicas los Miércoles a las 8:30 am.
 
 Aspiramos a que el equipo organizador sea de por lo menos 8 personas y proponemos el siguiente mecanismo para completar el cupo.
 * Quien tenga interés de sumarse al equipo organizador deberá ser aceptado por el equipo organizador inicial y podrá empezar a participar de las reuniones.
