@@ -20,7 +20,7 @@ I. Soy un asistente en devopsdays, aprendiendo y compartiendo con otros asistent
 
 II. Vengo a devopsdays para interactuar con la gente. Entiendo que las imágenes y el lenguaje que son sugerentes o despectivos ofenderán y harán que la gente se sienta incómoda. También entiendo que las personas pueden tener límites y sensibilidades diferentes a los míos. Aceptaré sin duda cuando se me informe que algo es ofensivo o inaceptable en el contexto del evento devopsdays.
 
-III. Nunca acosaré u ofenderé intencionalmente a otro asistente sin importar su género, orientación sexual, discapacidad, apariencia, tamaño, raza o religión, y no toleraré que otro asistente sea acosado u ofendido. Si soy consciente de que alguien es incómodo o inseguro, notificaré a los ofensores y a los organizadores del evento devopsdays.
+III. Nunca acosaré u ofenderé intencionalmente a otro asistente sin importar su género, orientación sexual, discapacidad, apariencia, tamaño, raza o religión, y no toleraré que otro asistente sea acosado u ofendido. Si soy consciente de que alguien está incómodo o inseguro, notificaré a los ofensores y a los organizadores del evento devopsdays.
 
 IV. Si estoy ofendido o acosado, informaré a las personas que me rodean que me hacen sentir segura y a los organizadores del evento. Si me siento seguro, a mi discreción, informaré a quienes denuncien las acciones específicas con la esperanza de que la otra parte sea bien intencionada e ignorante, pero no tengo la obligación de hacerlo.
 
