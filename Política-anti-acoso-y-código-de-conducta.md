@@ -1,6 +1,6 @@
 # POLITICA ANTI-ACOSO
 
-DevOpsDays se dedica a brindar una experiencia de conferencia sin hostigamiento para todos, independientemente del género, la orientación sexual, la discapacidad, la apariencia física, el tamaño del cuerpo, la raza o la religión. No toleramos el acoso de los participantes de la conferencia de ninguna forma. El lenguaje sexual y las imágenes no son apropiados para ningún lugar de la conferencia, incluidas las charlas. Los participantes de la conferencia que violen estas reglas pueden ser sancionados o expulsados ​​de la conferencia sin un reembolso a discreción de los organizadores de la conferencia.
+DevOpsDays se dedica a brindar una experiencia de conferencia sin hostigamiento para todos, independientemente del género, la orientación sexual, la discapacidad, la apariencia física, el tamaño del cuerpo, la raza o la religión. No toleramos el acoso de los participantes de la conferencia de ninguna forma. El lenguaje sexual y las imágenes no son apropiados para ningún lugar de la conferencia, incluidas las charlas. Los participantes de la conferencia que violen estas reglas pueden ser sancionados o expulsados ​​de la conferencia sin un reembolso, a discreción de los organizadores de la conferencia.
 
 El hostigamiento incluye comentarios verbales ofensivos relacionados con el género, la orientación sexual, la discapacidad, la apariencia física, el tamaño corporal, la raza, la religión, las imágenes sexuales en espacios públicos, la intimidación deliberada, el acecho, el seguimiento, el acoso de fotografías o grabaciones, la interrupción sostenida de conversaciones u otros eventos. Contacto físico inapropiado, y atención sexual no deseada. Se espera que los participantes a los que se les pida que detengan cualquier comportamiento de acoso cumplan de inmediato.
 
@@ -8,9 +8,9 @@ Los expositores en la sala de exposiciones, patrocinadores o puestos de vendedor
 
 Si un participante se involucra en una conducta de acoso, los organizadores de la conferencia pueden tomar cualquier acción que consideren apropiada, incluyendo advertir al ofensor o la expulsión de la conferencia sin reembolso.
 
-Si está siendo acosado, tenga en cuenta que alguien más está siendo acosado o tiene alguna otra inquietud, comuníquese con un miembro del personal de la conferencia de inmediato.
+Si está siendo acosado, entiende que alguien más está siendo acosado o tiene alguna otra inquietud, comuníquese con un miembro del personal de la conferencia de inmediato.
 
-El personal de la conferencia puede ser identificado por distintivos de personal distintos. El personal de la conferencia estará encantado de ayudar a los participantes a ponerse en contacto con la seguridad del hotel o del lugar de reunión o con la policía local, proporcionar escoltas o ayudar a los que sufren acoso a sentirse seguros durante la conferencia. Valoramos su asistencia.
+El personal de la conferencia puede ser identificado por sus distintivos personales. El personal de la conferencia estará encantado de ayudar a los participantes a ponerse en contacto con la seguridad del hotel o del lugar de reunión o con la policía local, proporcionar escoltas o ayudar a los que sufren acoso a sentirse seguros durante la conferencia. Valoramos su asistencia.
 
 Esperamos que los participantes se adhieran al código de conducta en todos los lugares de la conferencia y los eventos sociales relacionados con la conferencia.
 
