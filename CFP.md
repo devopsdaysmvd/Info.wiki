@@ -32,10 +32,9 @@ No le pidas a otra persona que escriba la propuesta por tí.
 Múltiples propuestas de la misma persona serán bienvenidas. Ten en cuenta las reglas anteriores.
 
 Para presentar las propuestas **Esto tenemos que decidir.**
-https://speakerfight.com/
-
-https://www.papercall.io/
-
-http://call4paperz.com/
-
-Formulario de Google ad-hoc.
+Fecha límite: 
+Sitios para presentar
+- https://speakerfight.com/
+- https://www.papercall.io/
+- http://call4paperz.com/
+- Formulario de Google ad-hoc.
